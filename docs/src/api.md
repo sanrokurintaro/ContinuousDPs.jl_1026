@@ -57,6 +57,14 @@ approx_lq
 insert_breaks
 ```
 
+When the kink locations are not known, they can be detected (one-dimensional
+states only):
+
+```@docs
+detect_kinks
+solve_with_kink_detection
+```
+
 ## Internal
 
 ```@autodocs
