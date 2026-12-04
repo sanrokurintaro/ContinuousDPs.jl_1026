@@ -19,3 +19,4 @@ include("test_cdp.jl")
 include("test_lq_approx.jl")
 include("test_cdp_multidim.jl")
 include("test_insert_breaks.jl")  # [added]
+include("test_kink_detection.jl")  # [added]

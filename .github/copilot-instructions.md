@@ -79,7 +79,8 @@ ALWAYS run these validation steps after making changes:
 │   ├── inner_solvers.jl     # Per-state inner maximization paths and sweeps
 │   ├── policy_system.jl     # Policy-evaluation collocation system assembly
 │   ├── lq_approx.jl         # Linear quadratic approximation methods
-│   └── insert_breaks.jl     # [added] insert (repeated) breakpoints into spline/linear bases for kinked value functions
+│   ├── insert_breaks.jl     # [added] insert (repeated) breakpoints into spline/linear bases for kinked value functions
+│   └── kink_detection.jl    # [added] detect_kinks (divided differences) and solve_with_kink_detection (1-D)
 ├── ext/
 │   ├── ContinuousDPsPOMDPsExt.jl    # POMDPs.jl interface (weakdeps: POMDPs, POMDPTools)
 │   └── examples/
@@ -97,7 +98,8 @@ ALWAYS run these validation steps after making changes:
 │   ├── test_cdp.jl              # Tests for core CDP functionality
 │   ├── test_cdp_multidim.jl     # Tests for multi-dimensional CDP
 │   ├── test_lq_approx.jl        # Tests for LQ approximation
-│   └── test_insert_breaks.jl    # [added] Tests for insert_breaks
+│   ├── test_insert_breaks.jl    # [added] Tests for insert_breaks
+│   └── test_kink_detection.jl   # [added] Tests for detect_kinks and solve_with_kink_detection
 ├── benchmark/
 │   ├── benchmarks.jl        # PkgBenchmark/BenchmarkTools suite (SUITE)
 │   ├── Project.toml         # Benchmark environment
