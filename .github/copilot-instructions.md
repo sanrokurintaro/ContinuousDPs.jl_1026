@@ -109,6 +109,7 @@ ALWAYS run these validation steps after making changes:
 │   ├── cdp_ex_MF_jl.ipynb           # Miranda & Fackler examples
 │   ├── cdp_ex_odu.jl                # Search with learning (belief MDP, callable weights)
 │   ├── cdp_ex_kink.jl               # [added] C^1 kink at a known location, solved with insert_breaks
+│   ├── kink_experiments/            # [added] accuracy experiments: known kinks vs plain, detection accuracy, detected vs plain (see its README.md)
 │   └── lqapprox_jl.ipynb            # LQ approximation examples
 └── Project.toml             # Package dependencies and metadata
 ```
