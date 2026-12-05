@@ -51,7 +51,7 @@ approx_lq
 
 ### Inserting Breakpoints (Kinked Value Functions)
 
-<!-- [added] helper documented here; usage in examples/cdp_ex_kink.jl -->
+<!-- [added] helper documented here; usage in examples/cdp_ex_kink.jl and examples/kink_experiments/ -->
 
 ```@docs
 insert_breaks
